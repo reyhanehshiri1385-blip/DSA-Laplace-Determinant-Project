@@ -21,7 +21,7 @@ public class Main {
         }
 
         double result = CalcLaplaceDeterminant.calcDeterminant(matrix);
-        System.out.printf("Determinant = %.4f\n", result);
+        System.out.printf("Determinant = %.2f\n", result);
 
         scanner.close();
     }

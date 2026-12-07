@@ -20,13 +20,13 @@ public class CalcLaplaceDeterminant {
 
         double det = 0;
 
-        // بسط لاپلاس روی سطر اول (سطح صفرم)
+        // بسط لاپلاس روی سطر اول (سطر صفرم)
         for (int j = 0; j < n; j++) {
             // ساخت زیرماتریس (کوچک‌تر) با حذف سطر ۰( صفر ) و ستون j
             double[][] subMatrix = createSubMatrix(matrix, 0, j);
 
-            // محاسبه علامت بر اساس (-1)^(i + j) -> اینجا سطر همیشه 0 است پس (-1)^j
-            double sign = ((0 + j) % 2 == 0) ? 1.0 : -1.0;
+            //محاسبه علامت بر اساس (-1)^(i + j) -> اینجا سطر همیشه 0 است پس -1 ^ j
+            double sign = ((j) % 2 == 0) ? 1.0 : -1.0;
 
             // رابطه بازگشتی: det += sign * matrix[0][j] * det(subMatrix)
             det += sign * matrix[0][j] * calcDeterminant(subMatrix);
